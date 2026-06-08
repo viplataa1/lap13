@@ -1,0 +1,17 @@
+.carousel-item{
+    height: 500px;
+}
+.bg-img1, .bg-img2, .bg-img3{
+    background-color: #000;
+    background-size: cover;
+    background-position: center;
+}
+.bg-img1{
+    background-image: url('./image/forest.jpg');
+}
+.bg-img2{
+    background-image: url('./image/lake.jpg');
+}
+.bg-img3{
+    background-image: url('./image/sunset.jpg');
+}
